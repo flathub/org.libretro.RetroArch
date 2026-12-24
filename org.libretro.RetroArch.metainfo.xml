@@ -4,9 +4,12 @@
   <id>org.libretro.RetroArch</id>
   <launchable type="desktop-id">org.libretro.RetroArch.desktop</launchable>
   <name>RetroArch</name>
+  <name xml:lang="fa">رتروآرچ</name>
   <summary>Frontend for emulators, game engines and media players</summary>
+  <summary xml:lang="fa">پیشانهٔ شبیه‌ساز‌ها، موتور‌های بازی و پخش‌کننده‌های رسانه</summary>
   <developer id="org.libretro">
     <name>libretro</name>
+    <name xml:lang="fa">لیب‌رترو</name>
   </developer>
   <url type="homepage">https://www.retroarch.com</url>
   <url type="vcs-browser">https://github.com/libretro/RetroArch</url>
@@ -29,18 +32,22 @@
   <screenshots>
     <screenshot type="default">
       <caption>RetroArch main menu</caption>
+      <caption xml:lang="fa">فهرست اصلی رتروآرچ</caption>
       <image type="source" width="1440" height="792">https://www.retroarch.com/images/ozone-tabs.png</image>
     </screenshot>
     <screenshot>
       <caption>RetroArch running the NES</caption>
+      <caption xml:lang="fa">رتروآرچ در حال اجرای نینتندو</caption>
       <image type="source" width="768" height="672">https://www.libretro.com/wp-content/uploads/2020/03/micromachines-200313-175514-768x672.png</image>
     </screenshot>
     <screenshot>
       <caption>Rabbit : a fighting game from 1997, one of the only Electronic Arts arcade games</caption>
+      <caption xml:lang="fa">خرگوش: بازی‌ای مبارزه‌ای از ۱۹۹۷، یکی از معدود بازی‌های آرکید الکترونیک آرتز</caption>
       <image type="source" width="768" height="575">https://www.libretro.com/wp-content/uploads/2020/03/rabbit-200313-180233-768x575.png</image>
     </screenshot>
     <screenshot>
       <caption>Wolfenstein 3D (Shareware)</caption>
+      <caption xml:lang="fa">ولفنشتاین سه‌بعدی (شیرور)</caption>
       <image type="source" width="768" height="480">https://www.libretro.com/wp-content/uploads/2020/02/gamemaps-200225-094528-768x480.png</image>
     </screenshot>
   </screenshots>
@@ -49,7 +56,7 @@
       RetroArch enables you to run classic games on a wide range of computers and consoles through its slick graphical interface. Settings are also unified so configuration is done once and for all.
     </p>
     <p>
-      It enables you to run classic games on a wide range of computers and consoles through its slick graphical interface. Settings are also unified so configuration is done once and for all. RetroArch has advanced features like shaders, netplay, rewinding, next-frame response times, runahead, and more!
+      RetroArch has advanced features like shaders, netplay, rewinding, next-frame response times, runahead, and more!
     </p>
   </description>
   <project_license>GPL-3.0-or-later</project_license>
@@ -59,6 +66,7 @@
       <description>
         <ul>
           <li>Update to RetroArch 1.22.2</li>
+          <li xml:lang="fa">ارتقا به رتروآرچ ۱٫۲۲٫۲</li>
         </ul>
       </description>
     </release>
@@ -800,7 +808,7 @@
         </ul>
       </description>
     </release>
-    <release version="1.14.0" date="2022-11-19">
+    <release version="1.14.0" date="2022-12-12">
       <url>https://github.com/libretro/RetroArch/releases/tag/v1.14.0</url>
       <description>
         <ul>
@@ -2527,7 +2535,7 @@
         </ul>
       </description>
     </release>
-    <release version="1.7.5" date="2018-10-2">
+    <release version="1.7.5" date="2018-10-01">
       <description>
         <ul>
           <li>CAMERA: Fix Video4Linux2 driver that broke years ago</li>
