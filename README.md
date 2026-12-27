@@ -44,7 +44,7 @@ There are a few libretro cores that have been been compiled with dependencies on
 
 HDR within Gamescope, like on the Steam Deck OLED, requires the Gamescope Vulkan layer:
 ```
-flatpak install --user flathub org.freedesktop.Platform.VulkanLayer.gamescope//25.08
+flatpak install --user flathub org.freedesktop.Platform.VulkanLayer.gamescope//26.08
 ```
 
 ## Update
